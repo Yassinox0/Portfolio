@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Périple de Yassine Benmansour</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">⚔️ YASSINE BENMANSOUR</div>
+            <ul>
+                <li><a href="#hero" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="#about" data-i18n="nav.about">Chronique</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Conquêtes</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Missive</a></li>
+            </ul>
+            <div class="lang-switch">
+                <button id="langToggle" class="lang-toggle" aria-label="Toggle language">🇫🇷 / 🇬🇧</button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1 class="reveal-on-scroll">Le Retour du Guerrier</h1>
+            <p class="hero-subtitle reveal-on-scroll">Un périple à travers batailles et code</p>
+            
+            <div class="hero-poem reveal-on-scroll">
+                "Par des terres lointaines et des épreuves usées,<br>
+                Au-delà des boucliers brisés et des bannières déchirées,<br>
+                J'écris ces mots à la lueur d'une bougie,<br>
+                Le récit de mon voyage, en cette nuit tranquille."
+            </div>
+
+            <div class="audio-player">
+                <p>🕯️ Jouer la mélodie du périple 🕯️</p>
+                <audio controls>
+                    <!-- Fallbacks: prefer a safe filename, then the original encoded filename -->
+                    <source src="audio/neil-gow-lament.ogg" type="audio/ogg">
+                    <source src="audio/the%20tune%20%27Neil%20Gow%27s%20Lament%20for%20his%20Wife%27s%20death%27.ogg" type="audio/ogg">
+                    Votre navigateur ne supporte pas l'élément audio.
+                </audio>
+            </div>
+
+            <a href="#about" class="btn reveal-on-scroll">Commencer la chronique</a>
+        </div>
+    </section>
+
+    <section id="about" class="journey-section">
+        <h2 class="reveal-on-scroll">La Chronique</h2>
+        <p class="section-intro reveal-on-scroll">"Chaque bataille menée a façonné le guerrier que je suis devenu"</p>
+        
+        <div class="about-content">
+            <div class="about-text reveal-on-scroll">
+                <p>Jeune diplômé en ingénierie informatique et réseaux (EMSI), je suis à la recherche d'opportunités pour mettre en pratique mes compétences en développement web et en business intelligence. Motivé et curieux, j'aborde chaque projet comme une nouvelle campagne.</p>
+                <p>Mon objectif : contribuer à des équipes techniques où je pourrai concevoir, développer et améliorer des solutions concrètes.</p>
+            </div>
+            
+            <div>
+                <div class="lamp-decoration reveal-on-scroll">🕯️</div>
+                <div class="skills">
+                    <div class="skill-card reveal-on-scroll">
+                        <h3>🛡️ Forteresse Backend</h3>
+                        <p>Java (JEE), Spring Boot, C#, .NET, Python, Node.js</p>
+                    </div>
+                    <div class="skill-card reveal-on-scroll">
+                        <h3>⚔️ Arsenal Frontend</h3>
+                        <p>React, Angular, JSF</p>
+                    </div>
+                    <div class="skill-card reveal-on-scroll">
+                        <h3>🌿 Maîtrise des données</h3>
+                        <p>Oracle, MySQL, Power BI</p>
+                    </div>
+                    <div class="skill-card reveal-on-scroll">
+                        <h3>📜 Outils</h3>
+                        <p>Git, GitLab, WildFly, Jaspersoft</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider">❋</div>
+
+    <section id="projects">
+        <h2 class="reveal-on-scroll">Conquêtes & campagnes</h2>
+        <p class="section-intro reveal-on-scroll">"Chaque victoire gravée dans la mémoire, chaque projet est le témoin de ma détermination"</p>
+        
+        <div class="projects">
+            <div class="project-card reveal-on-scroll">
+                <div class="project-img">⚔️</div>
+                <div class="project-content">
+                    <h3>PFE : Modélisation ACS (M2M)</h3>
+                    <p>Stage PFE (Mars-Sept 2025). Modélisation et enrichissement d'une solution ACS (Access Control Server) pour des systèmes transactionnels sécurisés.</p>
+                    <a href="#" class="btn">Voir la chronique</a>
+                </div>
+            </div>
+            <div class="project-card reveal-on-scroll">
+                <div class="project-img">🗡️</div>
+                <div class="project-content">
+                    <h3>Plateforme de transport (OUMDIN)</h3>
+                    <p>Stage (Juil-Août 2024). Participation à la conception et au développement d'une plateforme web pour le transport de marchandises.</p>
+                    <a href="#" class="btn">Voir la chronique</a>
+                </div>
+            </div>
+            <div class="project-card reveal-on-scroll">
+                <div class="project-img">🛡️</div>
+                <div class="project-content">
+                    <h3>Tableau de bord BI (Pleiades)</h3>
+                    <p>Stage (Juin-Juil 2023). Développement d'un tableau de bord interactif pour le suivi des performances.</p>
+                    <a href="#" class="btn">Voir la chronique</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider">❋</div>
+
+    <section id="contact" class="journey-section">
+        <h2 class="reveal-on-scroll">Envoyer votre missive</h2>
+        <p class="section-intro reveal-on-scroll">"Telles des lettres portées par des corbeaux, vos mots me parviendront"</p>
+        
+        <form class="contact-form reveal-on-scroll" id="contactForm">
+            <div class="form-group">
+                <label for="name">Votre nom</label>
+                <input type="text" id="name" placeholder="Compagnon de voyage..." required>
+            </div>
+            <div class="form-group">
+                <label for="email">Votre adresse de parchemin (email)</label>
+                <input type="email" id="email" placeholder="votre@message.com" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Votre message</label>
+                <textarea id="message" placeholder="Partagez votre histoire..." required></textarea>
+            </div>
+            <button type="submit" class="btn">Envoyer le message</button>
+            <div id="successMessage" class="success-message">Votre missive a bien été envoyée !</div>
+        </form>
+
+        <div class="lamp-decoration reveal-on-scroll">🕯️ 🌿 🕯️</div>
+    </section>
+
+    <footer>
+        <p>"Le périple continue, un pas à la fois"</p>
+        <p>&copy; 2025 Yassine Benmansour. Conçu avec dévouement et détermination.</p>
+        <div class="social-links">
+            <a href="#">LinkedIn</a>
+            <a href="https://github.com/Yassinox0" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:yassinebenmansour001@gmail.com">Email</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>
